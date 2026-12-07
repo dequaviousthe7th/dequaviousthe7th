@@ -34,7 +34,7 @@
   <a href="https://usehelm.host">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/img/helm-dark.svg">
-      <img alt="Helm: the software a small business runs on. 10+ paying businesses, 23 tools, English and Arabic." src="assets/img/helm-light.svg" width="100%">
+      <img alt="Helm: the software a small business runs on. 10+ paying businesses, 23 modules, English and Arabic." src="assets/img/helm-light.svg" width="100%">
     </picture>
   </a>
 </p>
