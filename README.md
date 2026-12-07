@@ -14,6 +14,7 @@
 
 <p align="center">
   <a href="https://khaledjamal.dev"><b>Portfolio/Website</b></a> &nbsp;·&nbsp;
+  <a href="https://khaledjamal.dev/hire"><b>For employers</b></a> &nbsp;·&nbsp;
   <a href="https://usehelm.host"><b>Helm</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/khaled-jamal"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://x.com/dequavious7th"><b>X</b></a> &nbsp;·&nbsp;
@@ -34,7 +35,7 @@
   <a href="https://usehelm.host">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/img/helm-dark.svg">
-      <img alt="Helm: the software a small business runs on. 10+ paying businesses, 23 modules, English and Arabic." src="assets/img/helm-light.svg" width="100%">
+      <img alt="Helm: the software a small business runs on. About 10 paying businesses, 9 tools, English and Arabic." src="assets/img/helm-light.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -42,12 +43,12 @@
 <h3 align="center">What else I build</h3>
 
 <p align="center">
-  <a href="https://khaledjamal.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/bifrost-dark.svg"><img alt="Bifröst: my own team of AI coding agents." src="assets/img/bifrost-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/PulseAgenticTrader"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/pulse-dark.svg"><img alt="Pulse: automated trading on Solana, built evidence first." src="assets/img/pulse-light.svg" width="49%"></picture></a>
+  <a href="https://khaledjamal.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/bifrost-dark.svg"><img alt="Bifröst: my own system of AI coding agents." src="assets/img/bifrost-light.svg" width="49%"></picture></a>
+  <a href="https://khaledjamal.dev/work/pulse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/pulse-dark.svg"><img alt="Pulse: my own live trading systems on Solana, now restarting with a partner." src="assets/img/pulse-light.svg" width="49%"></picture></a>
 </p>
 <p align="center">
   <a href="https://soltools.net"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/soltools-dark.svg"><img alt="SolTools: verifiable Solana tools with no platform fees." src="assets/img/soltools-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/dequaviousthe7th/file-converter-pro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/file-converter-dark.svg"><img alt="File Converter Pro: a desktop converter with 158 local conversion paths." src="assets/img/file-converter-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/dequaviousthe7th/file-converter-pro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/file-converter-dark.svg"><img alt="File Converter Pro: a desktop converter with 158 conversion paths across 34 formats." src="assets/img/file-converter-light.svg" width="49%"></picture></a>
 </p>
 <p align="center">
   <a href="https://thetrencher.wtf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/trencher-dark.svg"><img alt="The Trencher: a satirical roguelike about the Solana trenches." src="assets/img/trencher-light.svg" width="49%"></picture></a>

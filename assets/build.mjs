@@ -98,8 +98,8 @@ ${text("Khaled Jamal", 54, 142, 76, "black", t.fg, { track: -2.6 })}
 ${text("Software engineer. Founder of Helm.", 56, 186, 26, "reg", t.fg2, { track: -0.3 })}
 ${text(total.toLocaleString("en-US"), W - 56, 112, 52, "black", t.fg, { anchor: "end", track: -1.6 })}
 ${text("COMMITS, LAST 12 MONTHS", W - 56, 138, 13, "mono", t.fg3, { anchor: "end", track: 1.6 })}
-${text("10+", W - 56, 182, 26, "bold", t.fg, { anchor: "end" })}
-${text("BUSINESSES RUNNING ON HELM", W - 56, 204, 13, "mono", t.fg3, { anchor: "end", track: 1.6 })}
+${text("~10", W - 56, 182, 26, "bold", t.fg, { anchor: "end" })}
+${text("PAYING BUSINESSES ON HELM", W - 56, 204, 13, "mono", t.fg3, { anchor: "end", track: 1.6 })}
 ${cells}<g mask="url(#bmask)"><rect class="sweep" x="0" y="${Y0 - 4}" width="340" height="${7 * (CELL + GAP) + 8}" fill="url(#bband)"/></g>`;
   return shell(W, H, t, "b", `Khaled Jamal, software engineer and founder of Helm. ${total.toLocaleString("en-US")} commits in the last 12 months.`, defs, body, style);
 }
@@ -165,16 +165,16 @@ function divider(t) {
 const HELM = {
   slug: "helm", name: "Helm", logo: "helm-full.png", logoLight: "helm-light.png", accent: "#e2a050", status: "LIVE",
   body: "The software a small business runs on. Its website, bookings, customers, loyalty and courses in one dashboard, on its own domain, with no developer needed.",
-  stats: [["10+", "PAYING BUSINESSES"], ["23", "MODULES, YOU SEE YOURS"], ["2 months", "IDEA TO FIRST CLIENT"], ["EN + AR", "ON EVERY SCREEN"]],
+  stats: [["~10", "PAYING BUSINESSES"], ["9", "TOOLS, YOU SEE YOURS"], ["2 months", "IDEA TO FIRST CLIENT, AT MOST"], ["EN + AR", "ON EVERY SCREEN"]],
 };
 
 const CARDS = [
-  { slug: "bifrost", name: "Bifröst", logo: "bifrost-full.png", logoLight: "bifrost-light.png", accent: "#7f8cff", status: "PRIVATE", body: "My own team of AI coding agents. The first version stalled, so I rebuilt it from scratch around exactly what went wrong.", tags: ["TypeScript", "Claude Agent SDK", "MCP"] },
-  { slug: "pulse", name: "Pulse", logo: "pulse-mark.svg", accent: "#2dd4bf", status: "IN STUDY", body: "Automated trading on Solana, built evidence first. Hard limits, no market manipulation, and only code trades.", tags: ["Rust", "TypeScript", "Python", "Solana"] },
+  { slug: "bifrost", name: "Bifröst", logo: "bifrost-full.png", logoLight: "bifrost-light.png", accent: "#7f8cff", status: "PRIVATE", body: "My own system of AI coding agents, shipping changes to a live product. The first version stalled, so I had it rebuilt from scratch around exactly what went wrong.", tags: ["TypeScript", "Claude Agent SDK", "MCP"] },
+  { slug: "pulse", name: "Pulse", logo: "pulse-mark.svg", accent: "#2dd4bf", status: "RESTARTING", body: "My own live trading systems on Solana for seven months, moved from TypeScript to Rust along the way. Now restarting as a full bot with a partner, in Rust again.", tags: ["Rust", "Python", "Solana"] },
   { slug: "soltools", name: "SolTools", logo: "soltools-full.png", accent: "#9945ff", status: "LIVE", live: true, body: "Verifiable Solana tools with no platform fees. Reclaim rent, scan tokens, X-ray wallets and burn or lock, plus paid vanity addresses.", tags: ["TypeScript", "Next.js", "WASM", "Solana"] },
-  { slug: "file-converter", name: "File Converter Pro", logo: "fileconverter.png", accent: "#34cfa0", status: "OPEN SOURCE", body: "A desktop converter with 158 local conversion paths. No uploads, no telemetry, and nothing else to install.", tags: ["Rust", "Tauri 2", "TypeScript"] },
+  { slug: "file-converter", name: "File Converter Pro", logo: "fileconverter.png", accent: "#34cfa0", status: "OPEN SOURCE", body: "A desktop converter with 158 conversion paths across 34 formats. No uploads, no telemetry, and nothing else to install.", tags: ["Rust", "Tauri 2", "TypeScript"] },
   { slug: "trencher", name: "The Trencher", logo: "trencher.svg", accent: "#1fce63", status: "EARLY ACCESS", live: true, body: "A satirical roguelike about the Solana trenches. Twelve nights a run, with every sprite and sound made in code.", tags: ["JavaScript", "Cloudflare", "Unity"] },
-  { slug: "gossima", name: "Gossima", logo: "gossima-full.png", accent: "#f0783c", status: "COMING SOON", body: "You play, it keeps score. A spare phone on the back glass calls every point and cuts your highlights.", tags: ["Swift", "Computer vision", "PostgreSQL"] },
+  { slug: "gossima", name: "Gossima", logo: "gossima-full.png", accent: "#f0783c", status: "PROTOTYPE", body: "You play, it keeps score. A working prototype built in Swift: a spare phone on the back glass calls every point and cuts your highlights.", tags: ["Swift", "Computer vision", "PostgreSQL"] },
   { slug: "croffee", name: "Croffee", logo: "croffee-full.png", accent: "#ec4899", status: "CLIENT", live: true, body: "A croffle and specialty coffee spot in Beirut. Weekly picks, a full menu and cart, WhatsApp ordering and Toters delivery.", tags: ["Next.js", "TypeScript", "Helm"] },
   { slug: "kaged", name: "Kaged Production", logo: "kaged.png", accent: "#ef6a3f", status: "CLIENT", live: true, body: "A creative and film production team in Beirut. Built to show the work and get shoots booked.", tags: ["Next.js", "Motion", "Helm"] },
 ];
@@ -182,12 +182,12 @@ const CARDS = [
 const STACK = [
   { label: "Languages", logos: ["ts.svg", "js.svg", "rust.svg", "py.svg", "swift.svg"] },
   { label: "Frontend", logos: ["react.svg", "nextjs.svg", "tailwind.svg", "vite.svg", "framer.svg"] },
-  { label: "Backend", logos: ["nodejs.svg", "express.svg", "prisma.svg", "stripe.svg", "socketdotio.svg"] },
+  { label: "Backend", logos: ["nodejs.svg", "express.svg", "tokio.svg", "prisma.svg", "stripe.svg"] },
   { label: "AI", logos: ["claude.svg", "anthropic.svg", "modelcontextprotocol.svg", "chatgpt.svg", "deepseek.svg"] },
   { label: "Data", logos: ["postgres.svg", "redis.svg", "sqlite.svg", "supabase.svg", "bigquery.svg"] },
   { label: "Infrastructure", logos: ["cloudflare.svg", "linux.svg", "docker.svg", "nginx.svg", "githubactions.svg"] },
   { label: "Blockchain", logos: ["solana.svg", "jito.png", "grpc.png", "solidity.svg"] },
-  { label: "Apps and games", logos: ["reactnative.svg", "expo.svg", "tauri.svg", "electron.svg", "unity.svg"] },
+  { label: "Apps and games", logos: ["swift.svg", "tauri.svg", "electron.svg", "unity.svg", "reactnative.svg"] },
   { label: "Tools", logos: ["git.svg", "figma.svg", "playwright.svg", "vitest.svg", "resend.svg"] },
 ];
 
