@@ -14,6 +14,12 @@ jobs:
         with:
           node-version: 24
       - run: node assets/build.mjs
+      # The README shows PNG copies (GitHub's app doesn't draw SVGs), so redraw the PNG of every SVG that changed.
+      - run: |
+          changed=$(git diff --name-only -- 'assets/img/*.svg')
+          [ -z "$changed" ] && exit 0
+          npm i --no-save --no-package-lock puppeteer-core@24
+          node assets/png.mjs $changed
       - run: |
           git add assets
           git diff --cached --quiet && exit 0
